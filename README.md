@@ -1,5 +1,5 @@
-# 免费Clash节点分享 | 12月9日21.3M/S|免费Shadowrocket节点/SSR节点/V2ray节点/Clash节点/Singbox节点节点推荐  更新时间 2026-12-09 16:32:16
-所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://mianfeiclashjichang.github.io" target="_blank">点击跳转</a>
+# 免费Clash节点分享 | 12月11日22.7M/S|免费Shadowrocket节点/Singbox节点/SSR节点/V2ray节点/Clash节点节点推荐  更新时间 2026-12-11 10:05:39
+所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://mianfeiclashjiedian.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
 
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://mianfeiclashjichang.github.io/uploads/2026/12/0-20261209.yaml
-- https://mianfeiclashjichang.github.io/uploads/2026/12/1-20261209.yaml
-- https://mianfeiclashjichang.github.io/uploads/2026/12/2-20261209.yaml
-- https://mianfeiclashjichang.github.io/uploads/2026/12/3-20261209.yaml
-- https://mianfeiclashjichang.github.io/uploads/2026/12/4-20261209.yaml
+- https://mianfeiclashjiedian.github.io/uploads/2026/12/0-20261211.yaml
+- https://mianfeiclashjiedian.github.io/uploads/2026/12/1-20261211.yaml
+- https://mianfeiclashjiedian.github.io/uploads/2026/12/2-20261211.yaml
+- https://mianfeiclashjiedian.github.io/uploads/2026/12/3-20261211.yaml
+- https://mianfeiclashjiedian.github.io/uploads/2026/12/4-20261211.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://mianfeiclashjichang.github.io/uploads/2026/12/0-20261209.txt
-- https://mianfeiclashjichang.github.io/uploads/2026/12/1-20261209.txt
-- https://mianfeiclashjichang.github.io/uploads/2026/12/2-20261209.txt
-- https://mianfeiclashjichang.github.io/uploads/2026/12/3-20261209.txt
-- https://mianfeiclashjichang.github.io/uploads/2026/12/4-20261209.txt
+- https://mianfeiclashjiedian.github.io/uploads/2026/12/0-20261211.txt
+- https://mianfeiclashjiedian.github.io/uploads/2026/12/1-20261211.txt
+- https://mianfeiclashjiedian.github.io/uploads/2026/12/2-20261211.txt
+- https://mianfeiclashjiedian.github.io/uploads/2026/12/3-20261211.txt
+- https://mianfeiclashjiedian.github.io/uploads/2026/12/4-20261211.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://mianfeiclashjichang.github.io/uploads/2026/12/20261209.json
+- https://mianfeiclashjiedian.github.io/uploads/2026/12/20261211.json
 
 ## 更多Clash节点订阅 ：
 
